@@ -24,7 +24,8 @@ app.set('trust proxy', true);
 // 托管前端静态文件
 const path = require('path');
 // 前端 dist 目录相对于后端目录的路径
-const frontendDist = path.join(__dirname, '../../../frontend/dist');
+// backend/src/app.js → ../../frontend/dist
+const frontendDist = path.join(__dirname, '../../frontend/dist');
 console.log(`[static] Serving frontend from: ${frontendDist}`);
 app.use(express.static(frontendDist));
 
