@@ -1,0 +1,3015 @@
+✓ Database connection established
+✓ Database models synchronized
+✓ Server running on http://localhost:8080
+✓ Environment: production
+✓ Database connection established
+✓ Database models synchronized
+✓ Server running on http://localhost:8080
+✓ Environment: production
+Error: ENOENT: no such file or directory, stat 'D:\Apps\openclaw\workspace\frontend\dist\index.html'
+Error: ENOENT: no such file or directory, stat 'D:\Apps\openclaw\workspace\frontend\dist\index.html'
+Error: ENOENT: no such file or directory, stat 'D:\Apps\openclaw\workspace\frontend\dist\index.html'
+Error: ENOENT: no such file or directory, stat 'D:\Apps\openclaw\workspace\frontend\dist\index.html'
+✓ Database connection established
+✓ Database models synchronized
+✓ Server running on http://localhost:8080
+✓ Environment: production
+Error: ENOENT: no such file or directory, stat 'D:\Apps\openclaw\workspace\projects\frontend\dist\index.html'
+✓ Database connection established
+✓ Database models synchronized
+✓ Server running on http://localhost:8080
+✓ Environment: production
+✓ Database connection established
+✓ Database models synchronized
+✓ Server running on http://localhost:8080
+✓ Environment: production
+✓ Database connection established
+✓ Database models synchronized
+✓ Server running on http://localhost:8080
+✓ Environment: production
+✓ Database connection established
+✓ Database models synchronized
+✓ Server running on http://localhost:8080
+✓ Environment: production
+Cloning Git repository from https://github.com/lufnron/skills.git...
+Git commit error: GitConstructError: Cannot use simple-git on a directory that does not exist
+    at gitInstanceFactory (D:\Apps\openclaw\workspace\projects\skillhub\backend\node_modules\simple-git\dist\cjs\index.js:4797:11)
+    at ensureRepoExists (D:\Apps\openclaw\workspace\projects\skillhub\backend\src\services\gitService.js:22:17)
+    at commitZip (D:\Apps\openclaw\workspace\projects\skillhub\backend\src\services\gitService.js:50:9)
+    at uploadSkill (D:\Apps\openclaw\workspace\projects\skillhub\backend\src\controllers\upload.js:83:25)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5) {
+  task: undefined,
+  config: {
+    baseDir: 'D:/skillhub/repo',
+    binary: 'git',
+    maxConcurrentProcesses: 5,
+    config: [],
+    trimmed: false
+  }
+}
+✓ Database connection established
+✓ Database models synchronized
+✓ Server running on http://localhost:8080
+✓ Environment: production
+✓ Database connection established
+✓ Database models synchronized
+✓ Server running on http://localhost:8080
+✓ Environment: production
+✓ Database connection established
+✓ Database models synchronized
+✓ Server running on http://localhost:8080
+✓ Environment: production
+Git repository already exists
+Git commit error: GitResponseError: not a git repository (or any of the parent directories): .git
+    at Object.onError (D:\Apps\openclaw\workspace\projects\skillhub\backend\node_modules\simple-git\dist\cjs\index.js:4153:21)
+    at D:\Apps\openclaw\workspace\projects\skillhub\backend\node_modules\simple-git\dist\cjs\index.js:1929:25
+    at new Promise (<anonymous>)
+    at GitExecutorChain.handleTaskData (D:\Apps\openclaw\workspace\projects\skillhub\backend\node_modules\simple-git\dist\cjs\index.js:1917:16)
+    at GitExecutorChain.attemptRemoteTask (D:\Apps\openclaw\workspace\projects\skillhub\backend\node_modules\simple-git\dist\cjs\index.js:1904:42)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async GitExecutorChain.attemptTask (D:\Apps\openclaw\workspace\projects\skillhub\backend\node_modules\simple-git\dist\cjs\index.js:1876:18) {
+  task: {
+    commands: [ 'pull' ],
+    format: 'utf-8',
+    parser: [Function: parser],
+    onError: [Function: onError]
+  },
+  git: PullFailedSummary {
+    remote: '',
+    hash: { local: '', remote: '' },
+    branch: { local: '', remote: '' },
+    message: 'not a git repository (or any of the parent directories): .git'
+  }
+}
+✓ Database connection established
+✓ Database models synchronized
+✓ Server running on http://localhost:8080
+✓ Environment: production
+Cloning Git repository from https://github.com/lufnron/skills.git...
+Git commit error: GitError: Cloning into 'D:/skillhub/repo/skills'...
+fatal: unable to access 'https://github.com/lufnron/skills.git/': Failed to connect to github.com port 443 after 21071 ms: Could not connect to server
+
+    at Object.action (D:\Apps\openclaw\workspace\projects\skillhub\backend\node_modules\simple-git\dist\cjs\index.js:1451:25)
+    at PluginStore.exec (D:\Apps\openclaw\workspace\projects\skillhub\backend\node_modules\simple-git\dist\cjs\index.js:1500:29)
+    at D:\Apps\openclaw\workspace\projects\skillhub\backend\node_modules\simple-git\dist\cjs\index.js:1919:43
+    at new Promise (<anonymous>)
+    at GitExecutorChain.handleTaskData (D:\Apps\openclaw\workspace\projects\skillhub\backend\node_modules\simple-git\dist\cjs\index.js:1917:16)
+    at GitExecutorChain.attemptRemoteTask (D:\Apps\openclaw\workspace\projects\skillhub\backend\node_modules\simple-git\dist\cjs\index.js:1904:42)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async GitExecutorChain.attemptTask (D:\Apps\openclaw\workspace\projects\skillhub\backend\node_modules\simple-git\dist\cjs\index.js:1876:18) {
+  task: {
+    commands: [
+      'clone',
+      [String: 'https://github.com/lufnron/skills.git'],
+      [String: 'D:/skillhub/repo/skills/']
+    ],
+    format: 'utf-8',
+    parser: [Function: parser]
+  }
+}
+Cloning Git repository from https://github.com/lufnron/skills.git...
+Git commit error: TypeError: gitRepo.setConfig is not a function
+    at ensureRepoExists (D:\Apps\openclaw\workspace\projects\skillhub\backend\src\services\gitService.js:36:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async commitSourceCode (D:\Apps\openclaw\workspace\projects\skillhub\backend\src\services\gitService.js:76:3)
+    at async uploadSkill (D:\Apps\openclaw\workspace\projects\skillhub\backend\src\controllers\upload.js:97:19)
+Git repository already exists
+Git commit error: TypeError: git.setConfig is not a function
+    at commitSourceCode (D:\Apps\openclaw\workspace\projects\skillhub\backend\src\services\gitService.js:82:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async uploadSkill (D:\Apps\openclaw\workspace\projects\skillhub\backend\src\controllers\upload.js:97:19)
+✓ Database connection established
+✓ Database models synchronized
+✓ Server running on http://localhost:8080
+✓ Environment: production
+✓ Database connection established
+✓ Database models synchronized
+✓ Server running on http://localhost:8080
+✓ Environment: production
+Git repository already exists
+Git commit error: GitResponseError: unable to access 'https://github.com/lufnron/skills.git/': Failed to connect to github.com port 443 after 21070 ms: Could not connect to server
+    at Object.onError (D:\Apps\openclaw\workspace\projects\skillhub\backend\node_modules\simple-git\dist\cjs\index.js:4153:21)
+    at D:\Apps\openclaw\workspace\projects\skillhub\backend\node_modules\simple-git\dist\cjs\index.js:1929:25
+    at new Promise (<anonymous>)
+    at GitExecutorChain.handleTaskData (D:\Apps\openclaw\workspace\projects\skillhub\backend\node_modules\simple-git\dist\cjs\index.js:1917:16)
+    at GitExecutorChain.attemptRemoteTask (D:\Apps\openclaw\workspace\projects\skillhub\backend\node_modules\simple-git\dist\cjs\index.js:1904:42)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async GitExecutorChain.attemptTask (D:\Apps\openclaw\workspace\projects\skillhub\backend\node_modules\simple-git\dist\cjs\index.js:1876:18) {
+  task: {
+    commands: [ 'pull' ],
+    format: 'utf-8',
+    parser: [Function: parser],
+    onError: [Function: onError]
+  },
+  git: PullFailedSummary {
+    remote: '',
+    hash: { local: '', remote: '' },
+    branch: { local: '', remote: '' },
+    message: "unable to access 'https://github.com/lufnron/skills.git/': Failed to connect to github.com port 443 after 21070 ms: Could not connect to server"
+  }
+}
+Git repository already exists
+Git commit error: GitError: Pushing to https://github.com/lufnron/skills.git
+fatal: User cancelled dialog.
+bash: line 1: /dev/tty: No such device or address
+error: failed to execute prompt script (exit code 1)
+fatal: could not read Username for 'https://github.com': No such file or directory
+
+    at Object.action (D:\Apps\openclaw\workspace\projects\skillhub\backend\node_modules\simple-git\dist\cjs\index.js:1451:25)
+    at PluginStore.exec (D:\Apps\openclaw\workspace\projects\skillhub\backend\node_modules\simple-git\dist\cjs\index.js:1500:29)
+    at D:\Apps\openclaw\workspace\projects\skillhub\backend\node_modules\simple-git\dist\cjs\index.js:1919:43
+    at new Promise (<anonymous>)
+    at GitExecutorChain.handleTaskData (D:\Apps\openclaw\workspace\projects\skillhub\backend\node_modules\simple-git\dist\cjs\index.js:1917:16)
+    at GitExecutorChain.attemptRemoteTask (D:\Apps\openclaw\workspace\projects\skillhub\backend\node_modules\simple-git\dist\cjs\index.js:1904:42)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async GitExecutorChain.attemptTask (D:\Apps\openclaw\workspace\projects\skillhub\backend\node_modules\simple-git\dist\cjs\index.js:1876:18) {
+  task: {
+    commands: [ 'push', '--verbose', '--porcelain' ],
+    format: 'utf-8',
+    parser: [Function: parsePushResult]
+  }
+}
+Git repository already exists
+Git committed: de65d3bf156f6fdc957fd8a9577d377759d60c55 - Add/Update issue-overdue-analytics v1.0.0 by admin
+Git repository already exists
+Git committed: de65d3bf156f6fdc957fd8a9577d377759d60c55 - Add/Update issue-overdue-analytics v1.0.0 by admin
+Git repository already exists
+Git committed: de65d3bf156f6fdc957fd8a9577d377759d60c55 - Add/Update issue-overdue-analytics v1.0.0 by admin
+✓ Database connection established
+✓ Database models synchronized
+✓ Server running on http://localhost:8080
+✓ Environment: production
+✓ Database connection established
+✓ Database models synchronized
+✓ Server running on http://localhost:8080
+✓ Environment: production
+✓ Database connection established
+✓ Database models synchronized
+✓ Server running on http://localhost:8080
+✓ Environment: production
+✓ Database connection established
+✓ Database models synchronized
+✓ Server running on http://localhost:8080
+✓ Environment: production
+Git repository already exists
+Git push warning - commit succeeded but push failed: GitResponseError: unable to access 'https://github.com/lufnron/skills.git/': Failed to connect to github.com port 443 after 21062 ms: Could not connect to server
+    at Object.onError (D:\Apps\openclaw\workspace\projects\skillhub\backend\node_modules\simple-git\dist\cjs\index.js:4153:21)
+    at D:\Apps\openclaw\workspace\projects\skillhub\backend\node_modules\simple-git\dist\cjs\index.js:1929:25
+    at new Promise (<anonymous>)
+    at GitExecutorChain.handleTaskData (D:\Apps\openclaw\workspace\projects\skillhub\backend\node_modules\simple-git\dist\cjs\index.js:1917:16)
+    at GitExecutorChain.attemptRemoteTask (D:\Apps\openclaw\workspace\projects\skillhub\backend\node_modules\simple-git\dist\cjs\index.js:1904:42)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async GitExecutorChain.attemptTask (D:\Apps\openclaw\workspace\projects\skillhub\backend\node_modules\simple-git\dist\cjs\index.js:1876:18) {
+  task: {
+    commands: [ 'pull' ],
+    format: 'utf-8',
+    parser: [Function: parser],
+    onError: [Function: onError]
+  },
+  git: PullFailedSummary {
+    remote: '',
+    hash: { local: '', remote: '' },
+    branch: { local: '', remote: '' },
+    message: "unable to access 'https://github.com/lufnron/skills.git/': Failed to connect to github.com port 443 after 21062 ms: Could not connect to server"
+  }
+}
+✓ Database connection established
+✓ Database models synchronized
+✓ Server running on http://localhost:8080
+✓ Environment: production
+✓ Database connection established
+✓ Database models synchronized
+✓ Server running on http://localhost:8080
+✓ Environment: production
+Git repository already exists
+Git committed: de65d3bf156f6fdc957fd8a9577d377759d60c55 - Add/Update issue-overdue-analytics v3.0.0 by lfrong
+✓ Database connection established
+✓ Database models synchronized
+✓ Server running on http://localhost:8080
+✓ Environment: production
+Git repository already exists
+Git push warning - commit succeeded but push failed: GitResponseError: expected flush after ref listing
+    at Object.onError (D:\Apps\openclaw\workspace\projects\skillhub\backend\node_modules\simple-git\dist\cjs\index.js:4153:21)
+    at D:\Apps\openclaw\workspace\projects\skillhub\backend\node_modules\simple-git\dist\cjs\index.js:1929:25
+    at new Promise (<anonymous>)
+    at GitExecutorChain.handleTaskData (D:\Apps\openclaw\workspace\projects\skillhub\backend\node_modules\simple-git\dist\cjs\index.js:1917:16)
+    at GitExecutorChain.attemptRemoteTask (D:\Apps\openclaw\workspace\projects\skillhub\backend\node_modules\simple-git\dist\cjs\index.js:1904:42)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async GitExecutorChain.attemptTask (D:\Apps\openclaw\workspace\projects\skillhub\backend\node_modules\simple-git\dist\cjs\index.js:1876:18) {
+  task: {
+    commands: [ 'pull' ],
+    format: 'utf-8',
+    parser: [Function: parser],
+    onError: [Function: onError]
+  },
+  git: PullFailedSummary {
+    remote: '',
+    hash: { local: '', remote: '' },
+    branch: { local: '', remote: '' },
+    message: 'expected flush after ref listing'
+  }
+}
+Git repository already exists
+Git committed: de65d3bf156f6fdc957fd8a9577d377759d60c55 - Add/Update issue-overdue-analytics v4.0.0 by admin
+✓ Database connection established
+✓ Database models synchronized
+✓ Server running on http://localhost:8080
+✓ Environment: production
+✓ Database connection established
+✓ Database models synchronized
+✓ Server running on http://localhost:8080
+✓ Environment: production
+✓ Database connection established
+✓ Database models synchronized
+✓ Server running on http://localhost:8080
+✓ Environment: production
+✓ Database connection established
+✓ Database models synchronized
+✓ Server running on http://localhost:8080
+✓ Environment: production
+✓ Database connection established
+✓ Database models synchronized
+✓ Server running on http://localhost:8080
+✓ Environment: production
+✓ Database connection established
+✓ Database models synchronized
+✓ Server running on http://localhost:8080
+✓ Environment: production
+Git repository already exists
+Git committed: de65d3bf156f6fdc957fd8a9577d377759d60c55 - Add/Update issue-overdue-analytics v1.0.0 by admin
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✗ Startup failed: Too many keys specified; max 64 keys allowed
+✓ Database connection established
+✓ Database models synchronized
+✓ Server running on http://localhost:8080
+✓ Environment: production
+✓ Database connection established
+✓ Database models synchronized
+✓ Server running on http://localhost:8080
+✓ Environment: production
+✓ Database connection established
+✓ Database models synchronized
+✓ Server running on http://localhost:8080
+✓ Environment: production
+Git repository already exists
+Git committed: de65d3bf156f6fdc957fd8a9577d377759d60c55 - Add/Update issue-overdue-analytics v1.0.0 by admin
+✓ Database connection established
+✓ Database models synchronized
+✓ Server running on http://localhost:8080
+✓ Environment: production
+Git repository already exists
+Git committed: de65d3bf156f6fdc957fd8a9577d377759d60c55 - Add/Update issue-overdue-analytics v1.0.0 by admin
+✓ Database connection established
+✓ Database models synchronized
+✓ Server running on http://localhost:8080
+✓ Environment: production
+Git repository already exists
+Git committed: de65d3bf156f6fdc957fd8a9577d377759d60c55 - Add/Update issue-overdue-analytics v1.0.0 by admin
+✓ Database connection established
+✓ Database models synchronized
+✓ Server running on http://localhost:8080
+✓ Environment: production
+[auth] GET /categories authHeader: false
+[auth] No token
+[auth] GET /skills authHeader: false
+[auth] No token
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /skills authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] POST /skills/parse authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /skills/check-name authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] POST /skills/upload authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+Git repository already exists
+Git committed: de65d3bf156f6fdc957fd8a9577d377759d60c55 - Add/Update issue-overdue-analytics v1.0.0 by admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: false
+[auth] No token
+[auth] GET /skills authHeader: false
+[auth] No token
+[auth] GET /categories authHeader: false
+[auth] No token
+[auth] GET /skills authHeader: false
+[auth] No token
+✓ Database connection established
+✓ Database models synchronized
+✓ Server running on http://localhost:8080
+✓ Environment: production
+[auth] GET /categories authHeader: false
+[auth] No token
+[auth] GET /skills authHeader: false
+[auth] No token
+[auth] GET /categories authHeader: false
+[auth] No token
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /skills authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] POST /skills/parse authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /skills/check-name authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] POST /skills/upload authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+Git repository already exists
+Git committed: de65d3bf156f6fdc957fd8a9577d377759d60c55 - Add/Update issue-overdue-analytics v1.0.0 by admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /skills authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /skills authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /skills authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /admin/pending authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /admin/users authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /pending authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /users authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /skills authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+✓ Database connection established
+✓ Database models synchronized
+✓ Server running on http://localhost:8080
+✓ Environment: production
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] POST /skills/parse authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /skills/check-name authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] POST /skills/upload authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+Git repository already exists
+Git committed: de65d3bf156f6fdc957fd8a9577d377759d60c55 - Add/Update issue-overdue-analytics v1.0.0 by admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /skills authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] POST /skills/parse authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /skills/check-name authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] POST /skills/upload authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+Git repository already exists
+Git committed: de65d3bf156f6fdc957fd8a9577d377759d60c55 - Add/Update issue-overdue-analytics v1.0.0 by admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: false
+[auth] No token
+[auth] GET /skills authHeader: false
+[auth] No token
+[auth] GET /skills authHeader: false
+[auth] No token
+[auth] GET /categories authHeader: false
+[auth] No token
+[auth] GET /categories authHeader: false
+[auth] No token
+[auth] GET /skills authHeader: false
+[auth] No token
+✓ Database connection established
+✓ Database models synchronized
+✓ Server running on http://localhost:8080
+✓ Environment: production
+[auth] GET /categories authHeader: false
+[auth] No token
+[auth] GET /skills authHeader: false
+[auth] No token
+[auth] GET /categories authHeader: false
+[auth] No token
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /skills authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] POST /skills/parse authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /skills/check-name authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] POST /skills/upload authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+Git repository already exists
+Git committed: de65d3bf156f6fdc957fd8a9577d377759d60c55 - Add/Update issue-overdue-analytics v1.0.0 by admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /skills authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] POST /skills/parse authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /skills/check-name authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] POST /skills/upload authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+Git repository already exists
+Git committed: de65d3bf156f6fdc957fd8a9577d377759d60c55 - Add/Update issue-overdue-analytics v1.0.0 by admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /skills authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /skills authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /skills authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /skills authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /skills authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /skills authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /skills authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /skills authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] POST /skills/parse authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /skills/check-name authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] POST /skills/upload authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+Git repository already exists
+Git committed: de65d3bf156f6fdc957fd8a9577d377759d60c55 - Add/Update issue-overdue-analytics v1.0.0 by admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /skills authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] POST /skills/parse authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /skills/check-name authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] POST /skills/upload authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+Git repository already exists
+Git committed: de65d3bf156f6fdc957fd8a9577d377759d60c55 - Add/Update issue-overdue-analytics v1.0.0 by admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] POST /skills/parse authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /skills/check-name authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] POST /skills/upload authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+Git repository already exists
+Git committed: de65d3bf156f6fdc957fd8a9577d377759d60c55 - Add/Update issue-overdue-analytics v1.0.0 by admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /admin/pending authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /admin/users authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /pending authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /users authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /admin/pending authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /admin/users authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /pending authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /users authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /skills authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /skills authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /admin/pending authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /admin/users authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /pending authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /users authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /skills authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: false
+[auth] No token
+[auth] GET /skills authHeader: false
+[auth] No token
+[auth] GET /categories authHeader: false
+[auth] No token
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /skills authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] POST /skills/parse authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /skills/check-name authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] POST /skills/upload authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+Git repository already exists
+Git committed: de65d3bf156f6fdc957fd8a9577d377759d60c55 - Add/Update issue-overdue-analytics v1.0.0 by admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /admin/pending authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /admin/users authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /pending authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /users authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /skills authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: false
+[auth] No token
+[auth] GET /skills authHeader: false
+[auth] No token
+[auth] GET /categories authHeader: false
+[auth] No token
+[auth] GET /skills authHeader: false
+[auth] No token
+[auth] GET /categories authHeader: false
+[auth] No token
+[auth] GET /skills authHeader: false
+[auth] No token
+[auth] GET /categories authHeader: false
+[auth] No token
+[auth] GET /skills authHeader: false
+[auth] No token
+[auth] GET /categories authHeader: false
+[auth] No token
+[auth] GET /skills authHeader: false
+[auth] No token
+[auth] GET /categories authHeader: false
+[auth] No token
+[auth] GET /skills authHeader: false
+[auth] No token
+[auth] GET /categories authHeader: false
+[auth] No token
+[auth] GET /skills authHeader: false
+[auth] No token
+[auth] GET /categories authHeader: false
+[auth] No token
+[auth] GET /skills authHeader: false
+[auth] No token
+[auth] GET /categories authHeader: false
+[auth] No token
+[auth] GET /skills authHeader: false
+[auth] No token
+[auth] GET /categories authHeader: false
+[auth] No token
+[auth] GET /skills authHeader: false
+[auth] No token
+[auth] GET /categories authHeader: false
+[auth] No token
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /skills authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] POST /skills/parse authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /skills/check-name authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] POST /skills/upload authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+Git repository already exists
+Git committed: de65d3bf156f6fdc957fd8a9577d377759d60c55 - Add/Update issue-overdue-analytics v1.0.0 by admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /admin/pending authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /admin/users authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /pending authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /users authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /skills authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /admin/pending authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /admin/users authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /pending authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /users authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /skills authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /skills authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /skills authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /skills authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /skills authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /skills authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /skills authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /skills authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /skills authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /admin/pending authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /admin/users authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /pending authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /users authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /skills authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /skills authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: false
+[auth] No token
+[auth] GET /skills authHeader: false
+[auth] No token
+[auth] GET /categories authHeader: false
+[auth] No token
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /skills authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] POST /skills/parse authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /skills/check-name authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] POST /skills/upload authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+Git repository already exists
+Git committed: de65d3bf156f6fdc957fd8a9577d377759d60c55 - Add/Update issue-overdue-analytics v1.0.0 by admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] POST /skills/parse authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /skills/check-name authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] POST /skills/upload authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+Git repository already exists
+Git committed: de65d3bf156f6fdc957fd8a9577d377759d60c55 - Add/Update issue-overdue-analytics v1.0.0 by admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /skills authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: false
+[auth] No token
+[auth] GET /skills authHeader: false
+[auth] No token
+[auth] GET /categories authHeader: false
+[auth] No token
+[auth] GET /skills authHeader: false
+[auth] No token
+[auth] GET /categories authHeader: false
+[auth] No token
+[auth] GET /skills authHeader: false
+[auth] No token
+[auth] GET /categories authHeader: false
+[auth] No token
+[auth] GET /skills authHeader: false
+[auth] No token
+[auth] GET /categories authHeader: false
+[auth] No token
+[auth] GET /skills authHeader: false
+[auth] No token
+[auth] GET /categories authHeader: false
+[auth] No token
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /skills authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] POST /skills/parse authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /skills/check-name authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] POST /skills/upload authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+Git repository already exists
+Git committed: de65d3bf156f6fdc957fd8a9577d377759d60c55 - Add/Update issue-overdue-analytics v1.0.0 by admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /admin/pending authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /admin/users authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /pending authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /users authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /skills authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] POST /skills/parse authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /skills/check-name authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] POST /skills/upload authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+Git repository already exists
+Git committed: de65d3bf156f6fdc957fd8a9577d377759d60c55 - Add/Update issue-overdue-analytics v1.0.0 by admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] POST /skills/parse authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] POST /skills/parse authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /skills/check-name authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] POST /skills/upload authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+Git repository already exists
+Git committed: de65d3bf156f6fdc957fd8a9577d377759d60c55 - Add/Update issue-overdue-analytics v1.0.0 by admin
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /skills authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /skills authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: false
+[auth] No token
+[auth] GET /skills authHeader: false
+[auth] No token
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /skills authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /skills authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: false
+[auth] No token
+[auth] GET /skills authHeader: false
+[auth] No token
+[auth] GET /categories authHeader: false
+[auth] No token
+[auth] GET /skills authHeader: false
+[auth] No token
+[auth] GET /categories authHeader: false
+[auth] No token
+[auth] GET /skills authHeader: false
+[auth] No token
+✓ Database connection established
+✓ Database models synchronized
+✓ Server running on http://localhost:8080
+✓ Environment: production
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] DELETE /skills/1 authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[unpublish] 删除 Git 源码目录: D:\skillhub\repo\skills\skills\issue-overdue-analytics
+[unpublish] Git 提交删除成功: issue-overdue-analytics
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] DELETE /skills/1 authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+✓ Database connection established
+✓ Database models synchronized
+✓ Server running on http://localhost:8080
+✓ Environment: production
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] DELETE /skills/1 authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[unpublish] Git 源码目录不存在，跳过删除: D:\skillhub\repo\skills\issue-overdue-analytics
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] DELETE /skills/1 authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[unpublish] Git 源码目录不存在，跳过删除: D:\skillhub\repo\skills\issue-overdue-analytics
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+✓ Database connection established
+✓ Database models synchronized
+✓ Server running on http://localhost:8080
+✓ Environment: production
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] DELETE /skills/1 authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[unpublish] Git 源码目录不存在，跳过删除: D:\skillhub\repo\skills\issue-overdue-analytics
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] DELETE /skills/1 authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[unpublish] Git 源码目录不存在，跳过删除: D:\skillhub\repo\skills\issue-overdue-analytics
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] POST /skills/parse authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+✓ Database connection established
+✓ Database models synchronized
+✓ Server running on http://localhost:8080
+✓ Environment: production
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] POST /skills/parse authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] POST /skills/parse authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] POST /skills/parse authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+✓ Database connection established
+✓ Database models synchronized
+✓ Server running on http://localhost:8080
+✓ Environment: production
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] POST /skills/parse authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /skills/check-name authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] POST /skills/upload authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+Git repository already exists
+Git committed: 813acc70c57f17a1dda14633726be10da912389e - Add/Update issue-overdue-analytics v1.0.0 by admin
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /skills/1 authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /skills authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /skills authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] POST /skills/parse authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /skills/check-name authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] POST /skills/upload authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+Git repository already exists
+Git committed: 813acc70c57f17a1dda14633726be10da912389e - Add/Update issue-overdue-analytics v1.0.0 by admin
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] POST /skills/parse authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /skills/check-name authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] POST /skills/upload authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+Git repository already exists
+Git committed: 813acc70c57f17a1dda14633726be10da912389e - Add/Update issue-overdue-analytics v1.0.0 by admin
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+✓ Database connection established
+✓ Database models synchronized
+✓ Server running on http://localhost:8080
+✓ Environment: production
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] POST /skills/parse authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /skills/check-name authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] POST /skills/upload authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+Git repository already exists
+Git committed: 813acc70c57f17a1dda14633726be10da912389e - Add/Update issue-overdue-analytics v1.0.0 by admin
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /admin/pending authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /admin/users authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /pending authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /users authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /admin/pending authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /admin/users authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /pending authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /users authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /admin/pending authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /admin/users authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /pending authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /users authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /admin/pending authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /pending authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /admin/users authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /users authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] DELETE /skills/1 authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[unpublish] Git 源码目录不存在，跳过删除: D:\skillhub\repo\skills\issue-overdue-analytics
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] POST /skills/parse authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /skills/check-name authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] POST /skills/upload authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+Git repository already exists
+Git committed: 813acc70c57f17a1dda14633726be10da912389e - Add/Update issue-overdue-analytics v1.0.0 by admin
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] DELETE /skills/1 authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[unpublish] Git 源码目录不存在，跳过删除: D:\skillhub\repo\skills\issue-overdue-analytics
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] POST /skills/parse authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /skills/check-name authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] POST /skills/upload authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+Git repository already exists
+Git committed: 813acc70c57f17a1dda14633726be10da912389e - Add/Update issue-overdue-analytics v1.0.0 by admin
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /admin/pending authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /admin/users authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /pending authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /users authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /admin/pending authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /admin/users authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /pending authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /users authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+✓ Database connection established
+✓ Database models synchronized
+✓ Server running on http://localhost:8080
+✓ Environment: production
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /admin/pending authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /admin/users authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /pending authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /users authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] POST /skills/parse authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /skills/check-name authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] POST /skills/upload authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+Git repository already exists
+Git committed: 813acc70c57f17a1dda14633726be10da912389e - Add/Update issue-overdue-analytics v1.0.0 by admin
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /admin/pending authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /admin/users authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /pending authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /users authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /skills authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /skills/1 authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /skills authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /skills/1 authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /skills authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /skills authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /skills authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+[auth] GET /categories authHeader: true
+[auth] Decoded userId: 1
+[auth] GET /skills authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] Authenticated user: admin
+✓ Database connection established
+✓ Database models synchronized
+✓ Server running on http://localhost:8080
+✓ Environment: production
+[auth] GET /categories authHeader: false
+[auth] No token
+[auth] GET /skills authHeader: false
+[auth] No token
+[auth] GET /categories authHeader: false
+[auth] No token
+[auth] GET /skills authHeader: false
+[auth] No token
+[auth] GET /categories authHeader: false
+[auth] No token
+[auth] GET /skills authHeader: false
+[auth] No token
+[auth] GET /categories authHeader: false
+[auth] No token
+[auth] GET /skills authHeader: false
+[auth] No token
+[auth] GET /categories authHeader: false
+[auth] No token
+[auth] GET /skills authHeader: false
+[auth] No token
+[auth] GET /categories authHeader: false
+[auth] No token
+[auth] GET /skills authHeader: false
+[auth] No token
+[auth] GET /categories authHeader: false
+[auth] No token
+[auth] GET /skills authHeader: false
+[auth] No token
+[auth] GET /categories authHeader: false
+[auth] No token
+[auth] GET /skills authHeader: false
+[auth] No token
+✓ Database connection established
+✓ Database models synchronized
+✓ Server running on http://localhost:8080
+✓ Environment: production
+[auth] GET /categories authHeader: false
+[auth] No token
+[auth] GET /skills authHeader: false
+[auth] No token
+[auth] GET /categories authHeader: false
+[auth] No token
+[auth] GET /skills authHeader: false
+[auth] No token
+[auth] GET /categories authHeader: false
+[auth] No token
+[auth] GET /skills authHeader: false
+[auth] No token
+[auth] GET /categories authHeader: false
+[auth] No token
+[auth] GET /skills authHeader: false
+[auth] No token
+✓ Database connection established
+✓ Database models synchronized
+✓ Server running on http://localhost:8080
+✓ Environment: production
+[auth] POST /skills/parse authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /public/categories authHeader: false
+[auth] No token
+[auth] GET /public/skills authHeader: false
+[auth] No token
+✓ Database connection established
+✓ Database models synchronized
+✓ Server running on http://localhost:8080
+✓ Environment: production
+[static] Serving frontend from: D:\Apps\openclaw\workspace\projects\skillhub\frontend\dist
+✓ Database connection established
+✓ Database models synchronized
+✓ Server running on http://localhost:8080
+✓ Environment: production
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] GET /me authHeader: true
+[auth] Decoded userId: 1
+[auth] Authenticated user: admin
+[auth] POST /skills/parse authHeader: true
+[auth] Decoded userId: 2
+[auth] Authenticated user: lfrong
+[auth] POST /skills/parse authHeader: true
+[auth] Decoded userId: 2
+[auth] Authenticated user: lfrong
+[auth] GET /skills/check-name authHeader: true
+[auth] Decoded userId: 2
+[auth] Authenticated user: lfrong
+[auth] POST /skills/upload authHeader: true
+[auth] Decoded userId: 2
+[auth] Authenticated user: lfrong
+Git repository already exists
+Git push warning - commit succeeded but push failed: GitError: warning: could not open directory 'skills/requirement-analyzer/': No such file or directory
+fatal: pathspec 'skills/requirement-analyzer/' did not match any files
+
+    at Object.action (D:\Apps\openclaw\workspace\projects\skillhub\backend\node_modules\simple-git\dist\cjs\index.js:1451:25)
+    at PluginStore.exec (D:\Apps\openclaw\workspace\projects\skillhub\backend\node_modules\simple-git\dist\cjs\index.js:1500:29)
+    at D:\Apps\openclaw\workspace\projects\skillhub\backend\node_modules\simple-git\dist\cjs\index.js:1919:43
+    at new Promise (<anonymous>)
+    at GitExecutorChain.handleTaskData (D:\Apps\openclaw\workspace\projects\skillhub\backend\node_modules\simple-git\dist\cjs\index.js:1917:16)
+    at GitExecutorChain.attemptRemoteTask (D:\Apps\openclaw\workspace\projects\skillhub\backend\node_modules\simple-git\dist\cjs\index.js:1904:42)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async GitExecutorChain.attemptTask (D:\Apps\openclaw\workspace\projects\skillhub\backend\node_modules\simple-git\dist\cjs\index.js:1876:18) {
+  task: {
+    commands: [ 'add', 'skills/requirement-analyzer/' ],
+    format: 'utf-8',
+    parser: [Function: parser]
+  }
+}
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 2
+[auth] Authenticated user: lfrong
+[auth] DELETE /skills/2 authHeader: true
+[auth] Decoded userId: 2
+[auth] Authenticated user: lfrong
+[unpublish] 删除 Git 源码目录: D:\skillhub\repo\skills\requirement-analyzer
+[unpublish] Git 提交删除成功: requirement-analyzer
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 2
+[auth] Authenticated user: lfrong
+[static] Serving frontend from: D:\Apps\openclaw\workspace\projects\skillhub\frontend\dist
+✓ Database connection established
+✓ Database models synchronized
+✓ Server running on http://localhost:8080
+✓ Environment: production
+[auth] POST /skills/parse authHeader: true
+[auth] Decoded userId: 2
+[auth] Authenticated user: lfrong
+[auth] GET /skills/check-name authHeader: true
+[auth] Decoded userId: 2
+[auth] Authenticated user: lfrong
+[auth] POST /skills/upload authHeader: true
+[auth] Decoded userId: 2
+[auth] Authenticated user: lfrong
+Git repository already exists
+Git push warning - commit succeeded but push failed: GitError: warning: could not open directory 'skills/requirement-analyzer/': No such file or directory
+fatal: pathspec 'skills/requirement-analyzer/' did not match any files
+
+    at Object.action (D:\Apps\openclaw\workspace\projects\skillhub\backend\node_modules\simple-git\dist\cjs\index.js:1451:25)
+    at PluginStore.exec (D:\Apps\openclaw\workspace\projects\skillhub\backend\node_modules\simple-git\dist\cjs\index.js:1500:29)
+    at D:\Apps\openclaw\workspace\projects\skillhub\backend\node_modules\simple-git\dist\cjs\index.js:1919:43
+    at new Promise (<anonymous>)
+    at GitExecutorChain.handleTaskData (D:\Apps\openclaw\workspace\projects\skillhub\backend\node_modules\simple-git\dist\cjs\index.js:1917:16)
+    at GitExecutorChain.attemptRemoteTask (D:\Apps\openclaw\workspace\projects\skillhub\backend\node_modules\simple-git\dist\cjs\index.js:1904:42)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async GitExecutorChain.attemptTask (D:\Apps\openclaw\workspace\projects\skillhub\backend\node_modules\simple-git\dist\cjs\index.js:1876:18) {
+  task: {
+    commands: [ 'add', 'skills/requirement-analyzer/' ],
+    format: 'utf-8',
+    parser: [Function: parser]
+  }
+}
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 2
+[auth] Authenticated user: lfrong
+[auth] POST /skills/parse authHeader: true
+[auth] Decoded userId: 2
+[auth] Authenticated user: lfrong
+[auth] GET /skills/check-name authHeader: true
+[auth] Decoded userId: 2
+[auth] Authenticated user: lfrong
+[auth] POST /skills/upload authHeader: true
+[auth] Decoded userId: 2
+[auth] Authenticated user: lfrong
+Git repository already exists
+Git push warning - commit succeeded but push failed: GitError: warning: could not open directory 'skills/requirement-analyzer/': No such file or directory
+fatal: pathspec 'skills/requirement-analyzer/' did not match any files
+
+    at Object.action (D:\Apps\openclaw\workspace\projects\skillhub\backend\node_modules\simple-git\dist\cjs\index.js:1451:25)
+    at PluginStore.exec (D:\Apps\openclaw\workspace\projects\skillhub\backend\node_modules\simple-git\dist\cjs\index.js:1500:29)
+    at D:\Apps\openclaw\workspace\projects\skillhub\backend\node_modules\simple-git\dist\cjs\index.js:1919:43
+    at new Promise (<anonymous>)
+    at GitExecutorChain.handleTaskData (D:\Apps\openclaw\workspace\projects\skillhub\backend\node_modules\simple-git\dist\cjs\index.js:1917:16)
+    at GitExecutorChain.attemptRemoteTask (D:\Apps\openclaw\workspace\projects\skillhub\backend\node_modules\simple-git\dist\cjs\index.js:1904:42)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async GitExecutorChain.attemptTask (D:\Apps\openclaw\workspace\projects\skillhub\backend\node_modules\simple-git\dist\cjs\index.js:1876:18) {
+  task: {
+    commands: [ 'add', 'skills/requirement-analyzer/' ],
+    format: 'utf-8',
+    parser: [Function: parser]
+  }
+}
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 2
+[auth] Authenticated user: lfrong
+[static] Serving frontend from: D:\Apps\openclaw\workspace\projects\skillhub\frontend\dist
+✓ Database connection established
+✓ Database models synchronized
+✓ Server running on http://localhost:8080
+✓ Environment: production
+[auth] DELETE /skills/2 authHeader: true
+[auth] Decoded userId: 2
+[auth] Authenticated user: lfrong
+[unpublish] 删除 Git 源码目录: D:\skillhub\repo\skills\requirement-analyzer
+[unpublish] Git 提交删除成功: requirement-analyzer
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 2
+[auth] Authenticated user: lfrong
+[auth] POST /skills/parse authHeader: true
+[auth] Decoded userId: 2
+[auth] Authenticated user: lfrong
+[auth] GET /skills/check-name authHeader: true
+[auth] Decoded userId: 2
+[auth] Authenticated user: lfrong
+[auth] POST /skills/upload authHeader: true
+[auth] Decoded userId: 2
+[auth] Authenticated user: lfrong
+Git repository already exists
+Git committed: 4f335da52098d47df20f0f3aa239555eecc230c9 - Add/Update requirement-analyzer v1.0.0 by lfrong
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 2
+[auth] Authenticated user: lfrong
+[auth] DELETE /skills/2 authHeader: true
+[auth] Decoded userId: 2
+[auth] Authenticated user: lfrong
+[unpublish] 删除 Git 源码目录: D:\skillhub\repo\skills\requirement-analyzer
+[unpublish] Git 提交删除成功: requirement-analyzer
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 2
+[auth] Authenticated user: lfrong
+[static] Serving frontend from: D:\Apps\openclaw\workspace\projects\skillhub\frontend\dist
+✓ Database connection established
+✓ Database models synchronized
+✓ Server running on http://localhost:8080
+✓ Environment: production
+[auth] POST /skills/parse authHeader: true
+[auth] Decoded userId: 2
+[auth] Authenticated user: lfrong
+[auth] GET /skills/check-name authHeader: true
+[auth] Decoded userId: 2
+[auth] Authenticated user: lfrong
+[auth] POST /skills/upload authHeader: true
+[auth] Decoded userId: 2
+[auth] Authenticated user: lfrong
+Git repository already exists
+Git committed: 236721d90bc1a24ccf4937c19ef8882620120ff0 - Add/Update requirement-analyzer v1.0.0 by lfrong
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 2
+[auth] Authenticated user: lfrong
+[auth] DELETE /skills/2 authHeader: true
+[auth] Decoded userId: 2
+[auth] Authenticated user: lfrong
+[unpublish] 删除 Git 源码目录: D:\skillhub\repo\skills\requirement-analyzer
+[unpublish] Git 提交删除成功: requirement-analyzer
+[auth] GET /my/skills authHeader: true
+[auth] Decoded userId: 2
+[auth] Authenticated user: lfrong
