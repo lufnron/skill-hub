@@ -64,21 +64,26 @@ async function approveVersion(req, res) {
 
     // 需要解压归档 zip 到临时目录，再复制到 Git 目录
     const archiveZipPath = path.join(ARCHIVE_PATH, skill.name, `${skill.name}-${version.version}.zip`);
+    const GIT_SKILLS_SUBDIR = process.env.GIT_SKILLS_SUBDIR || '';
     
     if (fs.existsSync(archiveZipPath)) {
       // 创建临时目录
       const tempExtractDir = path.join(TEMP_PATH, `approve-${Date.now()}-${Math.random().toString(36).substr(2)}`);
       fs.mkdirSync(tempExtractDir, { recursive: true });
 
-      // 解压 zip
-      const unzipper = require('unzipper');
-      await fs.createReadStream(archiveZipPath)
-        .pipe(unzipper.Extract({ path: tempExtractDir }))
-        .promise();
+      // 解压 zip - 使用 adm-zip，和上传流程保持一致
+      const AdmZip = require('adm-zip');
+      const zip = new AdmZip(archiveZipPath);
+      zip.extractAllTo(tempExtractDir, true);
 
       // 找到 skill 源码目录（解压后一般是顶层目录包含 skill 内容）
       // 假设 zip 解压后根目录就是 skill 源码
-      const targetSkillDir = path.join(GIT_LOCAL_PATH, skill.name);
+      let targetSkillDir;
+      if (GIT_SKILLS_SUBDIR) {
+        targetSkillDir = path.join(GIT_LOCAL_PATH, GIT_SKILLS_SUBDIR, skill.name);
+      } else {
+        targetSkillDir = path.join(GIT_LOCAL_PATH, skill.name);
+      }
       
       // 如果目录已存在，先清空
       if (fs.existsSync(targetSkillDir)) {

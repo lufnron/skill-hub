@@ -62,7 +62,7 @@ function MySkills({ user, loading }) {
     form.setFieldsValue({
       display_name: skill.display_name,
       description: skill.description,
-      category_id: skill.category_id,
+      category_id: skill.category_id || undefined,
       tags: skill.tags ? skill.tags.split(',').map(t => t.trim()).join(', ') : ''
     });
     setEditModalVisible(true);

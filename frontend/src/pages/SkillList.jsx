@@ -19,7 +19,8 @@ function SkillList() {
   const [page, setPage] = useState(parseInt(searchParams.get('page')) || 1);
   const [pageSize, setPageSize] = useState(12);
   const [keyword, setKeyword] = useState(searchParams.get('keyword') || '');
-  const [category, setCategory] = useState(searchParams.get('category') || '');
+  const categoryParam = searchParams.get('category');
+  const [category, setCategory] = useState(categoryParam ? parseInt(categoryParam) : undefined);
   const [sort, setSort] = useState(searchParams.get('sort') || 'updated');
 
   useEffect(() => {

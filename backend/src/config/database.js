@@ -1,28 +1,27 @@
 
 const { Sequelize } = require('sequelize');
 require('dotenv').config();
+const path = require('path');
 
-const sequelize = new Sequelize(
-  process.env.DB_NAME || 'skillhub',
-  process.env.DB_USER || 'root',
-  process.env.DB_PASSWORD || '',
-  {
-    host: process.env.DB_HOST || 'localhost',
-    port: process.env.DB_PORT || 3306,
-    dialect: 'mysql',
+// 优先使用 DATABASE_URL，支持 SQLite
+if (process.env.DATABASE_URL) {
+  const sequelize = new Sequelize(process.env.DATABASE_URL, {
     logging: false,
     define: {
-      charset: 'utf8mb4',
-      collate: 'utf8mb4_unicode_ci',
       timestamps: true
-    },
-    pool: {
-      max: 5,
-      min: 0,
-      acquire: 30000,
-      idle: 10000
     }
-  }
-);
-
-module.exports = sequelize;
+  });
+  module.exports = sequelize;
+} else {
+  // 默认 SQLite
+  const dbPath = path.join(__dirname, '../../data.sqlite');
+  const sequelize = new Sequelize({
+    dialect: 'sqlite',
+    storage: dbPath,
+    logging: false,
+    define: {
+      timestamps: true
+    }
+  });
+  module.exports = sequelize;
+}

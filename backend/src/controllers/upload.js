@@ -13,6 +13,7 @@ const Category = require('../models/Category');
 const ARCHIVE_PATH = process.env.ARCHIVE_PATH || 'D:/skillhub/archives';
 const TEMP_PATH = process.env.TEMP_PATH || 'D:/skillhub/temp';
 const GIT_LOCAL_PATH = process.env.GIT_LOCAL_PATH || 'D:/skillhub/repo/skills';
+const GIT_SKILLS_SUBDIR = process.env.GIT_SKILLS_SUBDIR || '';
 
 /**
  * 上传 Skill
@@ -82,8 +83,12 @@ async function uploadSkill(req, res) {
     // 待审核版本审核通过后再提交 Git
     let targetSkillDir = null;
     if (!requiresApproval) {
-      // 目标: skills/<skillName>/
-      targetSkillDir = path.join(GIT_LOCAL_PATH, skillName);
+      // 目标: [skills/]<skillName>/
+      if (GIT_SKILLS_SUBDIR) {
+        targetSkillDir = path.join(GIT_LOCAL_PATH, GIT_SKILLS_SUBDIR, skillName);
+      } else {
+        targetSkillDir = path.join(GIT_LOCAL_PATH, skillName);
+      }
       
       // 如果目录已存在，先清空旧内容但保留目录
       if (fs.existsSync(targetSkillDir)) {
@@ -278,7 +283,9 @@ async function updateSkill(req, res) {
     await skill.update({
       display_name: display_name || skill.display_name,
       description: description !== undefined ? description : skill.description,
-      category_id: category_id !== undefined ? category_id : skill.category_id,
+      category_id: category_id !== undefined && category_id !== null && category_id !== '' 
+        ? parseInt(category_id) 
+        : null,
       tags: tags !== undefined ? tags : skill.tags
     });
 
@@ -309,8 +316,12 @@ async function deleteSkill(req, res) {
     }
 
     // 删除 Git 仓库中的源码目录
-    // GIT_LOCAL_PATH 已经是 .../repo/skills，所以不需要再加一层 skills
-    const targetSkillDir = path.join(GIT_LOCAL_PATH, skill.name);
+    let targetSkillDir;
+    if (GIT_SKILLS_SUBDIR) {
+      targetSkillDir = path.join(GIT_LOCAL_PATH, GIT_SKILLS_SUBDIR, skill.name);
+    } else {
+      targetSkillDir = path.join(GIT_LOCAL_PATH, skill.name);
+    }
     if (fs.existsSync(targetSkillDir)) {
       console.log(`[unpublish] 删除 Git 源码目录: ${targetSkillDir}`);
       fs.rmSync(targetSkillDir, { recursive: true, force: true });

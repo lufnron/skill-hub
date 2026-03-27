@@ -54,7 +54,7 @@ export const publicApi = {
   getSkillDetail: (id) => api.get(`/public/skills/${id}`),
   getVersions: (id) => api.get(`/public/skills/${id}/versions`),
   downloadSkill: (id, versionId) => {
-    let url = `/public/skills/${id}/download`;
+    let url = `/api/public/skills/${id}/download`;
     if (versionId) {
       url += `?version=${versionId}`;
     }

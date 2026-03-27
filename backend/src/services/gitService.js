@@ -12,6 +12,7 @@ const GIT_REMOTE_URL = process.env.GIT_REMOTE_URL || 'https://github.com/lufnron
 const GIT_LOCAL_PATH = process.env.GIT_LOCAL_PATH || 'D:/skillhub/repo/skills';
 const GIT_USER_NAME = process.env.GIT_USER_NAME || 'skillhub-bot';
 const GIT_USER_EMAIL = process.env.GIT_USER_EMAIL || 'skillhub@localhost';
+const GIT_SKILLS_SUBDIR = process.env.GIT_SKILLS_SUBDIR || ''; // 技能存放的子目录，例如 'skills'
 
 /**
  * 确保本地仓库存在，不存在则克隆
@@ -76,7 +77,7 @@ async function commitSourceCode(skillName, version, authorName) {
   await ensureRepoExists();
   
   const git = simpleGit(GIT_LOCAL_PATH);
-  const targetDir = `${skillName}/`;  // GIT_LOCAL_PATH 已经是 .../repo/skills，不需要再加一层 skills
+  const targetDir = GIT_SKILLS_SUBDIR ? `${GIT_SKILLS_SUBDIR}/${skillName}/` : `${skillName}/`;
   
   // 配置用户信息（确保每次都正确）
   await git.raw(['config', 'user.name', GIT_USER_NAME]);
